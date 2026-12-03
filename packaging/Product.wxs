@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?ifndef PayloadDir ?>
+<?define PayloadDir = "." ?>
+<?endif?>
+<!--
+  MSI layout for Lab 11.
+  Feature MainFeature is the installable unit the user selects.
+  Each Component is one file. The component KeyPath is that file.
+  Directory LocalAppDataFolder\HelloWorld_Maryam_Aboumerhi is where the files land.
+  setup_lab11.py passes -dPayloadDir so candle can find the built exe and docs.
+-->
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*"
+           Name="Hello World Maryam Aboumerhi"
+           Language="1033"
+           Version="1.0.0.0"
+           Manufacturer="Maryam Aboumerhi"
+           UpgradeCode="2B6E8A40-9C15-4F73-A281-6D4C0E9B7F52">
+    <Package InstallerVersion="500"
+             Compressed="yes"
+             InstallScope="perUser"
+             Description="A simple Hello World application by Maryam Aboumerhi"
+             Comments="EECE 435 Lab 11" />
+    <MediaTemplate EmbedCab="yes" />
+    <Feature Id="MainFeature"
+             Title="Hello World"
+             Level="1"
+             Description="Installs the Hello World program, README, help, and user guide">
+      <ComponentGroupRef Id="ProductComponents" />
+    </Feature>
+  </Product>
+
+  <Fragment>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="INSTALLFOLDER" Name="HelloWorld_Maryam_Aboumerhi" />
+      </Directory>
+    </Directory>
+  </Fragment>
+
+  <Fragment>
+    <ComponentGroup Id="ProductComponents" Directory="INSTALLFOLDER">
+      <Component Id="CmpExe" Guid="5C1A9E2F-7B34-4D60-9A18-2F6B0C8D4E71">
+        <File Id="FilExe" Source="$(var.PayloadDir)/helloworld.exe" KeyPath="yes" />
+      </Component>
+      <Component Id="CmpReadme" Guid="8E2B7C41-6A15-4F93-8D20-71C3A9E5B064">
+        <File Id="FilReadme" Source="$(var.PayloadDir)/README.md" KeyPath="yes" />
+      </Component>
+      <Component Id="CmpHelp" Guid="3F9D6A82-1C47-4B58-91E6-0A2D8C7B5F13">
+        <File Id="FilHelp" Source="$(var.PayloadDir)/help.txt" KeyPath="yes" />
+      </Component>
+      <Component Id="CmpGuide" Guid="7A4E1D93-5B28-4C06-8F77-6E1A3C9D2B40">
+        <File Id="FilGuide" Source="$(var.PayloadDir)/user_guide.txt" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+  </Fragment>
+</Wix>

@@ -1,0 +1,18 @@
+Hello World user guide
+Maryam Aboumerhi
+EECE 435 Lab 11
+
+Windows
+1. Double-click helloworld.msi, or run: msiexec /i helloworld.msi
+2. Open a command prompt and run:
+   %LOCALAPPDATA%\HelloWorld_Maryam_Aboumerhi\helloworld.exe
+3. The window should print: Hello, World from Maryam_Aboumerhi!
+
+Debian / Ubuntu / WSL
+1. sudo dpkg -i helloworld.deb
+2. /usr/local/bin/helloworld
+3. Check the package with: dpkg -l | grep helloworld
+
+Remove
+    Windows: Settings, Apps, or Control Panel, Programs and Features.
+    Linux: sudo dpkg -r helloworld

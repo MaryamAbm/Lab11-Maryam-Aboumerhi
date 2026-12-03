@@ -1,0 +1,7 @@
+build/
+tools/
+__pycache__/
+*.wixobj
+*.wixpdb
+_bintest.txt
+proof/programs-and-features.png

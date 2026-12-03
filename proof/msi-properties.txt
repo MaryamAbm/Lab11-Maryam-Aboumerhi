@@ -1,0 +1,6 @@
+Manufacturer=Maryam Aboumerhi
+ProductCode={D42C1F16-0096-4323-B566-F85837459F49}
+ProductLanguage=1033
+ProductName=Hello World Maryam Aboumerhi
+ProductVersion=1.0.0.0
+UpgradeCode={2B6E8A40-9C15-4F73-A281-6D4C0E9B7F52}

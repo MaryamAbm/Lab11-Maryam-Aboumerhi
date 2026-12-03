@@ -1,0 +1,26 @@
+dpkg-deb: building package 'helloworld' in '/mnt/c/Users/User/OneDrive - American University of Beirut/Desktop/435lab11/helloworld.deb'.
+===== dpkg-deb -I =====
+ new Debian package, version 2.0.
+ size 3670 bytes: control archive=260 bytes.
+     226 bytes,     8 lines   *  control              
+ Package: helloworld
+ Version: 1.0
+ Section: base
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Maryam Aboumerhi <mwa41@mail.aub.edu>
+ Description: A simple Hello World application
+  Prints Hello, World from Maryam_Aboumerhi!
+===== dpkg-deb -c =====
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/local/
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/local/bin/
+-rwxr-xr-x maryam/maryam 15968 2026-12-03 15:17 ./usr/local/bin/helloworld
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/share/
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/share/doc/
+drwxr-xr-x maryam/maryam     0 2026-12-03 15:17 ./usr/share/doc/helloworld/
+-rwxr-xr-x maryam/maryam  1278 2026-12-03 15:17 ./usr/share/doc/helloworld/README.md
+-rwxr-xr-x maryam/maryam   357 2026-12-03 15:17 ./usr/share/doc/helloworld/help.txt
+-rwxr-xr-x maryam/maryam   557 2026-12-03 15:17 ./usr/share/doc/helloworld/user_guide.txt
+sudo needs a password; the deb was built but not installed

@@ -1,0 +1,16 @@
+Hello World help
+Maryam Aboumerhi
+
+The program prints one line and then exits:
+
+    Hello, World from Maryam_Aboumerhi!
+
+Windows
+    After the MSI install, the program is at:
+    %LOCALAPPDATA%\HelloWorld_Maryam_Aboumerhi\helloworld.exe
+
+Linux
+    After the DEB install, run:
+    /usr/local/bin/helloworld
+
+No command-line options are used.
